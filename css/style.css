@@ -112,7 +112,7 @@ em {
     color: var(--wood);
     font-weight: 500;
 }
-.chapter-num { font-style: italic; font-weight: 400; }
+.chapter-num { font-style: italic; font-weight: 400; color: var(--accent); }
 .chapter-line {
     flex: 0 0 48px;
     height: 1px;
@@ -388,7 +388,7 @@ em {
 }
 .hero-title-line {
     display: block;
-    font-size: var(--fs-display-l);
+    font-size: clamp(50px, 8vw, 110px);
     color: var(--paper);
     opacity: 0;
     animation: fadeUp 1.2s var(--ease) forwards;
@@ -400,9 +400,9 @@ em {
     font-style: normal;
     font-weight: 300;
     color: var(--accent);
-    font-size: calc(var(--fs-display-l) * 0.92);
-    letter-spacing: -0.025em;
-    padding-left: 6%;
+    font-size: var(--fs-display-xl);
+    letter-spacing: -0.03em;
+    padding-left: 4%;
 }
 
 .hero-brand-block {
@@ -574,6 +574,52 @@ em {
     background: var(--bg);
     position: relative;
 }
+/* ====================================================
+   PHILOSOPHY — Brand declaration strip
+   ==================================================== */
+.philosophy {
+    padding: 100px 40px;
+    background: var(--bg-deep);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.philosophy-inner {
+    display: flex;
+    align-items: baseline;
+    gap: 28px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.philosophy-han {
+    font-family: var(--font-serif-ko);
+    font-size: clamp(52px, 9vw, 108px);
+    font-weight: 400;
+    color: var(--accent);
+    letter-spacing: 0.18em;
+    line-height: 1;
+}
+.philosophy-dash {
+    font-family: var(--font-serif-en);
+    font-size: clamp(28px, 4vw, 52px);
+    color: var(--ink-40);
+    font-style: normal;
+    line-height: 1;
+}
+.philosophy-text {
+    font-family: var(--font-serif-ko);
+    font-size: clamp(22px, 3.2vw, 42px);
+    font-weight: 300;
+    color: var(--ink-60);
+    letter-spacing: 0.04em;
+    line-height: 1;
+}
+@media (max-width: 560px) {
+    .philosophy { padding: 72px 24px; }
+    .philosophy-inner { flex-direction: column; gap: 12px; align-items: center; }
+}
+
 .story-chapter { justify-content: flex-start; }
 
 .story-headline {
